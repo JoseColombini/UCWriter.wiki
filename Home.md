@@ -24,3 +24,8 @@ It is a result of a research to propose an concrete syntax to an abstract syntax
   - All steps has a number as a name like '3', but if this step is inside a loop named '5', our step a qualified name '5.3'. With extension is the same, our extension is named 'c', so the steps will be like 'c.3'.
 
 ## Futures work and what you can help with
+
+
+## Team
+
+This research was made by José Colombini with the advise of Professor Fabio Levy Siqueira, both at Escola Politécnica da USP. And with the support of FAPESP, Fundação de Amparo a Pesquisa do Estado de São Paulo.
