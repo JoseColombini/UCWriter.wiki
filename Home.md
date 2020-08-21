@@ -1,3 +1,26 @@
 # Welcome to UCWriter
 
-UCWriter is a language to better represent use cases
+UCWriter is a framework to develop use cases representation, it uses the concepts of MDE to improve the model quality, creating a structured format to reduce ambiguity, inconsistency, not in conformance to a standard, unclear documentation etc.
+
+It is a result of a research to propose an concrete syntax to an abstract syntax and semantics that exist. The bases of UCWriter to represent the behavioral requirements are the abstract syntax and semantics of GUIMeta, the concrete syntax are inspired mainly on Cockburn works, but also looks to RUCM and UCMeta, and others.
+
+## Features
+
+- Represent use cases adressed by names and a tag number
+- Pre and post condition
+- Main flow:
+  - Steps are numbered in ascend order;
+  - Steps are specialized in user steps, system steps or repeating steps
+  - Repeating steps are similar to while loops, with a condition and a flow of steps inside (it allows loops inside loops);
+- Alternative Flows:
+  - Point to steps that start from;
+  - Named with letters;
+  - steps are numbered in ascend order (but are not specialized);
+  - Can end the use case or return to another step;
+- Can include another use case
+- Can represent more than one use case in a single file
+- Has logical operators for conditions (and, or, not)
+- All steps inherit what they are inside as part of its qualified name:
+  - All steps has a number as a name like '3', but if this step is inside a loop named '5', our step a qualified name '5.3'. With extension is the same, our extension is named 'c', so the steps will be like 'c.3'.
+
+## Futures work and what you can help with
