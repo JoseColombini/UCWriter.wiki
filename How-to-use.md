@@ -78,4 +78,7 @@ You can include another use case in one use case, at any step in Alternative Flo
 
 Conditions have logical operators: AND, OR, NOT. One condition is a simple sentence with this operators inside.
 
+### Example
+
+
 
