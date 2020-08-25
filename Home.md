@@ -33,6 +33,8 @@ To know how to enjoy with features of UCWrite accesses the wiki page [How to Use
 
 ## Futures work and what you can help with
 
+- You can help using and make sugestion
+- You can see what issues the code have in [issue section](https://github.com/JoseColombini/UCWriter/issues)
 
 ## Team
 
