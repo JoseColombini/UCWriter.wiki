@@ -2,11 +2,11 @@
 
 # How to use
 
-You can easily use with our [web editor](https://bit.ly/328tT97) (unfortunately it can hold just one user per time), or you can clone the repo and run in your machine (like any Xtext project) (I will release the eclipse plugin)
+You can easily use with our [web editor](https://bit.ly/328tT97) (unfortunately it allows only one user at a time), or you can clone the repo and run in your machine (like any Xtext project) (I will release the Eclipse plugin)
 
-Now you can Write, but What? 
+Now you can Write, but what? 
 
-This project divide the use case in three parts: Header, main flow and alternative flow.
+This project divides use cases in three parts: Header, main flow, and alternative flow.
 
 **Remember**: all the reserved words are uppercase.
 
@@ -14,11 +14,11 @@ The metadata between <> are your inputs to the use case.
 
 ## Header
 
-Here you will present your use case (UC) that is tagged by a integer number (INT) 2 points (:) and follow by the name you choose, resulting this
+Here you will present your use case (UC) that is tagged by a integer number (INT), a colon (:) and follow by the name you choose, resulting this
 
-> `UC <INT>: <Name of your usecas>`
+> `UC <INT>: <Name of your usecase>`
 
-After it you can now present (as optional) the  Precondition and Postcondition of your use case.
+Next you can represent the  Precondition and Postcondition of your use case (they are optional):
 
 > `PRECONDITION: <your precondition>`
 
@@ -26,21 +26,21 @@ After it you can now present (as optional) the  Precondition and Postcondition o
 
 ## Main Flow
 
-Here you will describe the main flow of your use case. To start you will declare the main flow (`MAIN FLOW:`) and in sequence, each line will have a step.
+Here you will describe the main flow of your use case. It begins with a declaration (`MAIN FLOW:`) and each following line will have a step.
 
-For the steps we need to understand the general structure and the disposal of then. Each step is named by a number, tagged by a type, added their information and it is disposal in one indentation level.
+For the steps we need to understand the general structure and the organization of them. Each step is named by a number, tagged by a type, have its information, and have one indentation level.
 
-After you declare the main flow, you add one indentation level, and another one is added for the steps inside loops (loops inside loops will increase successively)
+After you declare the main flow, you must add one indentation level, and another one is added if the step is inside a loop (loops inside loops will increase successively the indentation).
 
-Each step is named by an integer number in ascending order followed by a point (`.`), steps inside loops will also carry the number assigned to the _RepeatingStep_ they are inside, which we will call parent. Then you add the specialization of your step, it can be a _UserStep_, _SystemStep_, _RepeatingStep_, respectivly defined as `USER` `SYSTEM` `WHILE`
+Each step is named by an integer number in ascending order followed by a point (`.`). Steps inside loops will also have the number assigned to the _RepeatingStep_ they are inside, which we will call parent. A Step can be a _UserStep_ (executed by an Actor), _SystemStep_ (executed by the Subject), or _RepeatingStep_, respectivly by using the reserved words `USER` `SYSTEM` `WHILE`
 
-The final result of your main flow look like:
+The resulting main flow will look like:
 
 ```
 MAIN FLOW:
   1. USER <do something>
   2. SYSTEM <do something>
-  3. WHILE <**Condiiton**>
+  3. WHILE <**Condition**>
     3.1. USER <do something>
 ...
 
@@ -48,9 +48,9 @@ MAIN FLOW:
 
 ## Alternative flow
 
-Like the main flow you can declare the alternatives flows (`ALTERNATIVE FLOW:`) and add an indentation level, now you can create the alternative flow, it is started with a letter followed by a point and the number of the step that it extend (`CHAR.INT.`) , the you use `IF` followed by the condition of your alternative flow. Under the alternative flow, the _AlternativeSteps_ are in one more indentation level, theses steps are a number in ascend order and the sentence, they are not specialized.
+Alternatives flows are declared using the sequence `ALTERNATIVE FLOW:`. The flows inside it must have an indentation level. Each flow starts with a letter followed by a point and the number of the step that it extend (`CHAR.INT.`). The condition that causes the flow is represented after the reserved word `IF`. Under the alternative flow, the _AlternativeSteps_ must have an additional indentation level. They are represented by a number in ascending order and a sentence.
 
-The end of an alternative flow can be a return to other flow (`RETURN TO`) or an end of the use case (`UC END`).
+The end of an alternative flow can be a return to the original flow (`RETURN TO`) or an end of the use case (`UC END`).
 
 ```
 ALTERNATIVE FLOW:
@@ -68,7 +68,7 @@ ALTERNATIVE FLOW:
 ## Other features
 
 ### Include
-You can include another use case in one use case, at any step in Alternative Flow or Main Flow using this structure.
+You can include another use case, at any step in Alternative Flow or Main Flow, by using this structure:
 
 ```
 <STEP NUMBER>. INCLUDE <use case name>
