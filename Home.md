@@ -35,6 +35,7 @@ To know how to enjoy with features of UCWrite accesses the wiki page [How to Use
 
 - You can help using and make sugestion
 - You can see what issues the code have in [issue section](https://github.com/JoseColombini/UCWriter/issues)
+- If you know some web design it will be very Nice!
 
 ## Team
 
